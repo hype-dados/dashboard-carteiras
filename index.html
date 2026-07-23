@@ -176,6 +176,7 @@
       <div class="big">Solte a planilha aqui</div>
       <div class="sm">Arraste a <b>Base de dados aqui</b> ou clique para escolher.</div>
       <span class="btn">Escolher arquivo .xlsx</span>
+      <div style="margin-top:12px;font-size:10.5px;color:var(--ink-3);font-weight:600">build v3.1</div>
     </div>
     <div class="gErr" id="gErr"></div>
     <div class="priv"><b>Seus dados não saem daqui.</b> A planilha é lida inteiramente no seu navegador — nada é enviado a servidor algum. Por isso este painel pode ser publicado num link aberto: quem abre só vê gráficos depois de carregar a própria planilha.</div>
@@ -643,7 +644,7 @@ function render(){
   document.getElementById('fNote').textContent=`Recorte: ${F.de} → ${F.ate} · ${F.cart.size}/${ALL_CART.length} carteiras (${nC} linhas) · ${F.comp.size}/${ALL_COMP.length} compradores (${nP} linhas)`;
   document.getElementById('pageTitle').textContent=TITLES[tab][0];
   document.getElementById('pageSub').textContent=TITLES[tab][1];
-  document.getElementById('foot').innerHTML=`Fonte: planilha carregada no navegador · as abas Carteiras e Compradores são independentes (sem vínculo entre si) — cada filtro age sobre a sua base. Ponderada do ranking: % no prazo × ${W_PRAZO} + % saving × ${W_CUSTO}. Custo apurado a partir de 2026-01.`;
+  document.getElementById('foot').innerHTML=`<b>build v3.1</b> · Fonte: planilha carregada no navegador · as abas Carteiras e Compradores são independentes (sem vínculo entre si) — cada filtro age sobre a sua base. Ponderada do ranking: % no prazo × ${W_PRAZO} + % saving × ${W_CUSTO}. Custo apurado a partir de 2026-01.`;
   document.querySelectorAll('.baseseg').forEach(seg=>seg.querySelectorAll('button').forEach(b=>
     b.setAttribute('aria-pressed', b.dataset.base===bases[seg.dataset.seg])));
   if(tab==='geral')renderGeral(); else if(tab==='prazo')renderPrazo(); else renderCusto();
