@@ -1,0 +1,9 @@
+# NUNCA versionar planilhas — elas contêm dados internos e o GitHub Pages é público.
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+
+# temporários
+.DS_Store
+Thumbs.db
